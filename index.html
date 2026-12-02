@@ -1,78 +1,550 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>lxlyx99.cn</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html, body {
-      height: 100%;
-    }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
-        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-      background: #ffffff;
-      color: #1a1a1a;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 24px;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .domain {
-      font-size: clamp(28px, 6vw, 48px);
-      font-weight: 300;
-      letter-spacing: 0.04em;
-      color: #111111;
-    }
-
-    .divider {
-      width: 40px;
-      height: 1px;
-      background: #d9d9d9;
-      margin: 24px 0;
-    }
-
-    .tagline {
-      font-size: clamp(14px, 2.5vw, 16px);
-      font-weight: 300;
-      letter-spacing: 0.12em;
-      color: #888888;
-    }
-
-    footer {
-      position: fixed;
-      bottom: 24px;
-      left: 0;
-      right: 0;
-      text-align: center;
-      font-size: 13px;
-      font-weight: 300;
-      letter-spacing: 0.05em;
-      color: #999999;
-      padding: 0 16px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>成都灯箱制作_成都发光字制作｜门店招牌工程 - 舜王广告·双桥</title>
+<meta name="description" content="舜王广告·双桥在成都做灯箱与发光字：超薄、拉布、吸塑、立式灯箱，树脂、无边、迷你、背光、外露字，配套门头招牌、形象墙、楼体亮化与印刷物料；量尺、出图、制作、安装、售后一条线，门店在成华区双桥路171号，电话400-999-0004。">
+<meta name="keywords" content="成都灯箱制作,成都发光字制作,成都门头招牌,成都超薄灯箱,成都拉布灯箱,成都吸塑灯箱,成都立式灯箱,成都树脂发光字,成都无边发光字,成都迷你发光字,成都背光字,成都外露发光字,成都招牌安装,成都广告工程,成都形象墙制作,成都楼体亮化">
+<meta name="robots" content="index,follow">
+<meta name="geo.region" content="CN-SC">
+<meta name="geo.placename" content="成都">
+<meta property="og:type" content="website">
+<meta property="og:title" content="成都灯箱制作_成都发光字制作｜门店招牌工程 - 舜王广告·双桥">
+<meta property="og:description" content="灯箱看结构，发光字看字壳。成都门店招牌的量尺、出图、制作、安装与售后，门店在成华区双桥路171号。">
+<link rel="preconnect" href="https://img.shunking.cn">
+<link rel="preconnect" href="https://miaoda.feishu.cn">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap">
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-  <main>
-    <h1 class="domain">lxlyx99.cn</h1>
-    <div class="divider"></div>
-    <p class="tagline">欢迎访问</p>
-  </main>
 
-  <footer>
-    版权所有 © 2026 成都舜王科技有限公司互联网事业部
-  </footer>
+<!-- 顶部信息条 -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="topbar__l">
+      <span>成都市成华区双桥路 171 号附 7 号</span>
+      <span class="sep"></span>
+      <span>周一至周日 <b>09:00–20:00</b></span>
+    </div>
+    <div class="topbar__r">
+      <span>业务咨询 <b>400-999-0004</b></span>
+      <span class="sep"></span>
+      <span>售后 <b>135-5025-3625</b></span>
+    </div>
+  </div>
+</div>
+
+<!-- 页头 -->
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="舜王广告·双桥 首页">
+      <span class="brand__mark">舜</span>
+      <span class="brand__txt">
+        <strong>舜王广告·双桥</strong>
+        <span>LIGHT · SIGN · PRINT</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="lightbox.html">灯箱</a>
+      <a href="letters.html">发光字</a>
+      <a href="sign.html">门头招牌</a>
+      <a href="cases.html">案例</a>
+      <a href="process.html">做法</a>
+      <a href="services.html">业务范围</a>
+      <a href="contact.html">联系我们</a>
+    </nav>
+    <a class="head__tel" href="tel:4009990004">
+      <small>业务咨询</small>
+      <b>400-999-0004</b>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="打开菜单"><i></i></button>
+  </div>
+</header>
+
+<main>
+<!-- 英雄区：整屏幻灯 -->
+<section class="hero" id="home">
+  <div class="hero__stage" id="heroStage">
+    <div class="hero__slide is-on" data-cap="铝板底板 · 字壳 80mm · LED 模组" data-kicker="门头招牌 · 铝板与立体字" data-t1="把店面的光" data-em="做成晚上的招牌" data-lede="白天看形，夜里看光。铝板还是木作，先看门楣进深与墙体；字壳厚度、折边与灯珠间距，决定正面看是否齐整。">
+      <img src="https://img.shunking.cn/cdswgg/static/upload/image/20240712/1720714683205956.jpg" alt="成都门头招牌：铝板底板配立体字，夜间亮灯实拍">
+    </div>
+    <div class="hero__slide" data-cap="铝框 20–30mm · 侧发光 · 换画免拆框" data-kicker="超薄灯箱 · 铝框与画面" data-t1="薄一点" data-em="画面才贴得住墙" data-lede="20–30mm 铝框贴墙安装，不占门楣；换画不拆框，走廊、电梯厅和窄门脸更常用。">
+      <img src="https://img.shunking.cn/cdswgg/static/upload/image/20240708/1720453717224009.jpg" alt="成都超薄灯箱：贴墙安装的灯箱画面与正面亮度">
+    </div>
+    <div class="hero__slide" data-cap="洗墙 + 轮廓 · 分回路控制" data-kicker="楼体亮化 · 洗墙与轮廓" data-t1="把立面" data-em="从黑里拉出来" data-lede="洗墙、轮廓与重点位分开控制；先看墙面材质与观看距离，再定灯具角度、色温与回路。">
+      <img src="https://img.shunking.cn/cdswgg/static/upload/image/20240709/1720456622116851.jpg" alt="成都楼体亮化：建筑立面夜间照明">
+    </div>
+  </div>
+  <div class="hero__scrim"></div>
+  <div class="wrap hero__inner">
+    <div class="hero__copy" id="heroCopy">
+      <div class="hero__kicker" id="heroKicker">门头招牌 · 铝板与立体字</div>
+      <h1 class="hero__title" id="heroTitle">把店面的光<br><em>做成晚上的招牌</em></h1>
+      <p class="hero__lede" id="heroLede">白天看形，夜里看光。铝板还是木作，先看门楣进深与墙体；字壳厚度、折边与灯珠间距，决定正面看是否齐整。</p>
+    </div>
+    <div class="hero__cta">
+      <a class="btn btn--light" href="tel:4009990004">400-999-0004</a>
+      <a class="btn btn--ghost" href="#craft">先看做法</a>
+    </div>
+    <div class="hero__foot">
+      <div class="hero__cap"><b id="heroNo">01</b><span id="heroCap">门头招牌 / 铝板底板 + 立体字</span></div>
+      <div class="hero__dots" id="heroDots" role="tablist" aria-label="首屏图片切换">
+        <button class="hero__dot is-on" data-i="0" aria-label="第 1 张"></button>
+        <button class="hero__dot" data-i="1" aria-label="第 2 张"></button>
+        <button class="hero__dot" data-i="2" aria-label="第 3 张"></button>
+      </div>
+      <div class="hero__arrows">
+        <button class="hero__arw" id="heroPrev" aria-label="上一张">←</button>
+        <button class="hero__arw" id="heroNext" aria-label="下一张">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 数据条 -->
+<div class="metrics">
+  <div class="wrap">
+    <div class="stat"><b data-count="4">04</b><span>类灯箱结构</span></div>
+    <div class="stat"><b data-count="5">05</b><span>类发光字</span></div>
+    <div class="stat"><b data-count="6">06</b><span>类案例实拍</span></div>
+    <div class="stat"><b>09–20</b><span>门店营业时间</span></div>
+  </div>
+</div>
+
+<!-- 走马灯 -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>超薄灯箱</span><span>拉布灯箱</span><span>吸塑灯箱</span><span>立式导视</span><span>树脂字</span><span>无边字</span><span>迷你字</span><span>背光字</span><span>外露字</span><span>铝塑板门头</span><span>形象墙</span><span>楼体亮化</span>
+    <span>超薄灯箱</span><span>拉布灯箱</span><span>吸塑灯箱</span><span>立式导视</span><span>树脂字</span><span>无边字</span><span>迷你字</span><span>背光字</span><span>外露字</span><span>铝塑板门头</span><span>形象墙</span><span>楼体亮化</span>
+  </div>
+</div>
+
+<!-- 01 两条主线 -->
+<section class="sec" id="craft">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <span class="kicker reveal">01 / 两条主线</span>
+        <h2 class="h2 reveal">灯箱看结构，<em>发光字看字壳</em></h2>
+      </div>
+      <p class="sec__note reveal" data-d="1">同样一块门头，做法不同，白天与夜里的观感差别很大。下面只列常做的几类，具体按门楣尺寸与电源位置定。<br><a class="sec__more" href="lightbox.html">看灯箱结构 →</a> <a class="sec__more" href="letters.html">看发光字类型 →</a></p>
+    </div>
+
+    <div class="capgrid">
+      <div>
+        <div class="capcol__label"><b>灯箱 / LIGHTBOX</b><span>04 TYPES</span></div>
+
+        <a class="cap reveal" href="box-ultrathin.html">
+          <span class="cap__no">01</span>
+          <span class="cap__name">超薄灯箱</span>
+          <span class="cap__meta">20–30mm 铝框，贴墙安装；适合门楣窄、走廊与电梯厅，画面亮且不占空间。</span>
+          <span class="cap__arw">→</span>
+        </a>
+        <a class="cap reveal" data-d="1" href="box-fabric.html">
+          <span class="cap__no">02</span>
+          <span class="cap__name">拉布灯箱</span>
+          <span class="cap__meta">布面可换、画面可做大；商场中庭与沿街大画面常用，换画不用拆框。</span>
+          <span class="cap__arw">→</span>
+        </a>
+        <a class="cap reveal" data-d="2" href="box-blister.html">
+          <span class="cap__no">03</span>
+          <span class="cap__name">吸塑灯箱</span>
+          <span class="cap__meta">面板吸塑成形，字与底一体；远看有形，适合连锁店统一形象。</span>
+          <span class="cap__arw">→</span>
+        </a>
+        <a class="cap reveal" data-d="3" href="box-pillar.html">
+          <span class="cap__no">04</span>
+          <span class="cap__name">立式导视</span>
+          <span class="cap__meta">落地安装，需先定基础固定与布线；商场、园区与售楼部门口常见。</span>
+          <span class="cap__arw">→</span>
+        </a>
+      </div>
+
+      <div>
+        <div class="capcol__label"><b>发光字 / LETTERS</b><span>05 TYPES</span></div>
+
+        <a class="cap reveal" href="letters-resin.html">
+          <span class="cap__no">01</span>
+          <span class="cap__name">树脂发光字</span>
+          <span class="cap__meta">字面饱满、光均匀；笔画过细时树脂易流挂，需按笔画下限控制。</span>
+          <span class="cap__arw">→</span>
+        </a>
+        <a class="cap reveal" data-d="1" href="letters-edge.html">
+          <span class="cap__no">02</span>
+          <span class="cap__name">无边发光字</span>
+          <span class="cap__meta">字面与字壳齐平，正面看不到边；适合商场店与前台背景。</span>
+          <span class="cap__arw">→</span>
+        </a>
+        <a class="cap reveal" data-d="2" href="letters-mini.html">
+          <span class="cap__no">03</span>
+          <span class="cap__name">迷你发光字</span>
+          <span class="cap__meta">字壳精细、笔画纤细；室内标识与专柜常用，户外需评估防水。</span>
+          <span class="cap__arw">→</span>
+        </a>
+        <a class="cap reveal" data-d="3" href="letters-back.html">
+          <span class="cap__no">04</span>
+          <span class="cap__name">背光字</span>
+          <span class="cap__meta">光从字后打出，墙面形成光晕；适合石材、木饰面等有质感的前台墙。</span>
+          <span class="cap__arw">→</span>
+        </a>
+        <a class="cap reveal" data-d="3" href="letters-exposed.html">
+          <span class="cap__no">05</span>
+          <span class="cap__name">外露发光字</span>
+          <span class="cap__meta">灯珠外露，远距离辨识度高；楼顶大字与厂区招牌常用，单颗可换。</span>
+          <span class="cap__arw">→</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 场景选型 -->
+<section class="sec sec--paper2" id="scene">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <span class="kicker reveal">02 / 按场景定做法</span>
+        <h2 class="h2 reveal">先看店开在哪，<em>再定用什么</em></h2>
+      </div>
+      <p class="sec__note reveal" data-d="1">下表是常见组合，不是标准答案。门楣坡度、物业审批、电源位置变了，做法也要跟着变。</p>
+    </div>
+
+    <table class="ctable reveal">
+      <thead>
+        <tr>
+          <th style="width:18%">场景</th>
+          <th style="width:34%">常做组合</th>
+          <th style="width:30%">要先确认</th>
+          <th style="width:18%">参考节奏</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>街边餐饮</td>
+          <td data-l="组合">铝塑板底板 + 外露字 + 灯带</td>
+          <td data-l="先确认">门楣是否有坡度、上方有无遮挡、电源从哪接</td>
+          <td data-l="节奏">5–8 个工作日</td>
+        </tr>
+        <tr>
+          <td>商场专柜</td>
+          <td data-l="组合">超薄灯箱 + 无边字</td>
+          <td data-l="先确认">商场画面审批、色号是否指定、安装时段</td>
+          <td data-l="节奏">7–10 个工作日</td>
+        </tr>
+        <tr>
+          <td>写字楼前台</td>
+          <td data-l="组合">不锈钢字 + 背光 + 形象墙打底</td>
+          <td data-l="先确认">安装高度、墙体材质、物业施工窗口</td>
+          <td data-l="节奏">6–9 个工作日</td>
+        </tr>
+        <tr>
+          <td>园区与厂区</td>
+          <td data-l="组合">立式导视 + 导向牌 + 楼顶大字</td>
+          <td data-l="先确认">基础固定、布线距离、抗风要求</td>
+          <td data-l="节奏">8–12 个工作日</td>
+        </tr>
+        <tr>
+          <td>连锁门店</td>
+          <td data-l="组合">统一字壳 + 统一色号 + 标准底板</td>
+          <td data-l="先确认">样板确认、批量色差、各店尺寸差异</td>
+          <td data-l="节奏">按批次排产</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 03 产品与工艺 -->
+<section class="sec products" id="products">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <span class="kicker reveal">03 / 产品与工艺</span>
+        <h2 class="h2 reveal">实物拍给你看，<em>比效果图可靠</em></h2>
+      </div>
+      <p class="sec__note reveal" data-d="1">下面都是做过的实物：灯箱面板、字壳背面、印刷品与安装节点。点开可以看大图，注意看边缘与拼缝。<br><a class="sec__more" href="products.html">看全部实物 →</a></p>
+    </div>
+
+    <div class="pgrid">
+      <button class="pcard reveal" type="button" data-full="https://img.shunking.cn/cdswgg/static/upload/image/20240709/1720457078199034.jpg" data-title="金属字门头 / 字壳与灯珠排布">
+        <img src="https://img.shunking.cn/cdswgg/static/upload/image/20240709/1720457078199034.jpg" alt="金属字门头实物：字壳与灯珠排布" loading="lazy">
+        <span class="pcard__meta"><b>金属字门头</b><i>LETTERS</i></span>
+      </button>
+      <button class="pcard reveal" data-d="1" type="button" data-full="https://img.shunking.cn/cdswgg/static/upload/image/20240712/1720714459392388.jpg" data-title="金属字细节 / 折边与焊接">
+        <img src="https://img.shunking.cn/cdswgg/static/upload/image/20240712/1720714459392388.jpg" alt="金属发光字细节：折边与焊接" loading="lazy">
+        <span class="pcard__meta"><b>金属字细节</b><i>DETAIL</i></span>
+      </button>
+      <button class="pcard reveal" data-d="2" type="button" data-full="https://img.shunking.cn/cdswgg/static/upload/image/20240712/1720720666199919.jpg" data-title="木作牌匾 / 面漆与字口">
+        <img src="https://img.shunking.cn/cdswgg/static/upload/image/20240712/1720720666199919.jpg" alt="木作牌匾实物：面漆与字口" loading="lazy">
+        <span class="pcard__meta"><b>木作牌匾</b><i>SIGN</i></span>
+      </button>
+      <button class="pcard reveal" data-d="3" type="button" data-full="https://img.shunking.cn/cdswgg/static/upload/image/20240709/1720459005119395.jpg" data-title="前台形象墙 / 背光字落位">
+        <img src="https://img.shunking.cn/cdswgg/static/upload/image/20240709/1720459005119395.jpg" alt="前台形象墙：背光字与墙面落位" loading="lazy">
+        <span class="pcard__meta"><b>前台形象墙</b><i>WALL</i></span>
+      </button>
+      <button class="pcard reveal" type="button" data-full="https://img.shunking.cn/cdswgg/static/upload/image/20240712/1720717886136850.jpg" data-title="画册印刷 / 装订与色差">
+        <img src="https://img.shunking.cn/cdswgg/static/upload/image/20240712/1720717886136850.jpg" alt="画册印刷实物：装订与色差" loading="lazy">
+        <span class="pcard__meta"><b>画册印刷</b><i>PRINT</i></span>
+      </button>
+      <button class="pcard reveal" data-d="1" type="button" data-full="https://img.shunking.cn/cdswgg/static/upload/image/20240712/1720716993180254.jpg" data-title="手提袋 / 纸张与提手">
+        <img src="https://img.shunking.cn/cdswgg/static/upload/image/20240712/1720716993180254.jpg" alt="手提袋实物：纸张与提手工艺" loading="lazy">
+        <span class="pcard__meta"><b>手提袋</b><i>PAPER</i></span>
+      </button>
+      <button class="pcard reveal" data-d="2" type="button" data-full="https://img.shunking.cn/cdswgg/static/upload/image/20240712/1720715281167718.jpg" data-title="名片 / 纸张与后道">
+        <img src="https://img.shunking.cn/cdswgg/static/upload/image/20240712/1720715281167718.jpg" alt="名片实物：纸张与后道工艺" loading="lazy">
+        <span class="pcard__meta"><b>名片</b><i>CARD</i></span>
+      </button>
+      <button class="pcard reveal" data-d="3" type="button" data-full="https://img.shunking.cn/cdswgg/static/upload/image/20240708/1720452398191092.jpg" data-title="不干胶 / 刀模与覆膜">
+        <img src="https://img.shunking.cn/cdswgg/static/upload/image/20240708/1720452398191092.jpg" alt="不干胶标签实物：刀模与覆膜" loading="lazy">
+        <span class="pcard__meta"><b>不干胶</b><i>LABEL</i></span>
+      </button>
+    </div>
+    <p class="pgrid__hint reveal">点击任一图片看大图 · 实物拍摄，颜色以现场样块为准；画面中的品牌与标识归权利人所有</p>
+  </div>
+</section>
+
+<!-- 04 案例 -->
+<section class="sec cases" id="cases">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <span class="kicker reveal">04 / 现场实拍</span>
+        <h2 class="h2 reveal">做过的几种<em>门脸</em></h2>
+      </div>
+      <p class="sec__note reveal" data-d="1">图片来自本站项目与制作现场；画面中的品牌名称与标识归权利人所有，仅作工艺与场景说明。<br><a class="sec__more" href="cases.html">看更多现场 →</a></p>
+    </div>
+  </div>
+  <div class="rail" id="rail">
+    <figure class="case reveal">
+      <div class="case__img"><img src="https://img.shunking.cn/cdswgg/static/upload/image/20240712/1720714683205956.jpg" alt="成都门头招牌案例：铝塑板底板配立体字" loading="lazy"></div>
+      <div class="case__body"><span class="case__tag">SIGN / 01</span><span class="case__name">门头招牌</span></div>
+    </figure>
+    <figure class="case reveal" data-d="1">
+      <div class="case__img"><img src="https://img.shunking.cn/cdswgg/static/upload/image/20240712/1720714533700123.jpg" alt="成都门头招牌案例：铝板底板与灯带组合" loading="lazy"></div>
+      <div class="case__body"><span class="case__tag">SIGN / 02</span><span class="case__name">门头灯带</span></div>
+    </figure>
+    <figure class="case reveal" data-d="2">
+      <div class="case__img"><img src="https://img.shunking.cn/cdswgg/static/upload/image/20240709/1720459005119395.jpg" alt="成都前台形象墙案例：背光字与墙面结合" loading="lazy"></div>
+      <div class="case__body"><span class="case__tag">WALL / 03</span><span class="case__name">前台形象墙</span></div>
+    </figure>
+    <figure class="case reveal" data-d="3">
+      <div class="case__img"><img src="https://img.shunking.cn/cdswgg/static/upload/image/20240708/1720454172148828.jpg" alt="成都发光字案例：背光字门头夜间效果" loading="lazy"></div>
+      <div class="case__body"><span class="case__tag">LETTERS / 04</span><span class="case__name">背光字门头</span></div>
+    </figure>
+    <figure class="case reveal" data-d="3">
+      <div class="case__img"><img src="https://img.shunking.cn/cdswgg/static/upload/image/20240709/1720456622116851.jpg" alt="成都楼体亮化案例：建筑立面夜间照明" loading="lazy"></div>
+      <div class="case__body"><span class="case__tag">FACADE / 05</span><span class="case__name">楼体亮化</span></div>
+    </figure>
+    <figure class="case reveal" data-d="3">
+      <div class="case__img"><img src="https://img.shunking.cn/cdswgg/static/upload/image/20240712/1720717886136850.jpg" alt="成都画册印刷案例：企业画册成品" loading="lazy"></div>
+      <div class="case__body"><span class="case__tag">PRINT / 06</span><span class="case__name">画册印刷</span></div>
+    </figure>
+  </div>
+  <p class="rail__hint">左右拖动查看 · 共 6 组</p>
+</section>
+
+<!-- 04 流程 -->
+<section class="sec" id="process">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <span class="kicker reveal">05 / 从量尺到通电</span>
+        <h2 class="h2 reveal">五个环节，<em>每一步都有交付物</em></h2>
+      </div>
+      <p class="sec__note reveal" data-d="1">口头说的容易忘，所以每一步都留东西：尺寸单、确认图、验收单，后面有争议时能对得上。<br><a class="sec__more" href="process.html">看完整流程 →</a></p>
+    </div>
+
+    <div class="steps">
+      <div class="step reveal">
+        <div class="step__no">01</div>
+        <div class="step__body">
+          <h3>现场量尺</h3>
+          <p>量门楣宽高与净空，记录坡度、遮挡、墙面材质与电源位置；拍照留档，避免只凭一张正面照下单。</p>
+        </div>
+      </div>
+      <div class="step reveal" data-d="1">
+        <div class="step__no">02</div>
+        <div class="step__body">
+          <h3>图纸与打样</h3>
+          <p>出比例图与字稿，确认字高、字距、色号与灯珠排布；深色与荧光色先打小样，避免大货色差。</p>
+        </div>
+      </div>
+      <div class="step reveal" data-d="2">
+        <div class="step__no">03</div>
+        <div class="step__body">
+          <h3>车间制作</h3>
+          <p>底板开料、字壳成型、打磨喷漆、布线试灯；出厂前整组通电，记录亮度与色温。</p>
+        </div>
+      </div>
+      <div class="step reveal" data-d="3">
+        <div class="step__no">04</div>
+        <div class="step__body">
+          <h3>现场安装</h3>
+          <p>按墙体固定方式施工，涉及高空与用电的环节按规范执行；安装完成清理现场并测试开关与定时。</p>
+        </div>
+      </div>
+      <div class="step reveal" data-d="3">
+        <div class="step__no">05</div>
+        <div class="step__body">
+          <h3>验收与回访</h3>
+          <p>交付验收单，写明质保范围与响应方式；使用一段时间后回访，查看光衰与结构松动情况。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 业务范围与门店 -->
+<section class="sec sec--paper2" id="scope">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <span class="kicker reveal">06 / 业务与门店</span>
+        <h2 class="h2 reveal">做招牌，也做<em>配套的物料</em></h2>
+      </div>
+      <p class="sec__note reveal" data-d="1">门头之外，形象墙、亮化、标识与印刷也在做；同一个项目由同一支团队对接，少一层转述。<br><a class="sec__more" href="services.html">看全部业务 →</a></p>
+    </div>
+
+    <div class="facts">
+      <div class="facts__block">
+        <div class="flabel reveal">SCOPE / 服务范围</div>
+        <ul class="scope reveal" data-d="1">
+          <li>门头招牌</li><li>超薄灯箱</li><li>拉布灯箱</li><li>吸塑灯箱</li><li>立式导视</li>
+          <li>树脂发光字</li><li>无边发光字</li><li>迷你发光字</li><li>背光字</li><li>外露发光字</li>
+          <li>形象墙</li><li>楼体亮化</li><li>标识标牌</li><li>印刷物料</li>
+        </ul>
+        <div class="mapph reveal" data-d="2">
+          <b>先电话说清场景</b>
+          <span>门店在哪、门楣多宽、想要白天显眼还是夜里亮，电话里就能先判断做法与大致区间。</span>
+        </div>
+      </div>
+
+      <div class="facts__block reveal" data-d="1">
+        <div class="flabel">STORE / 门店信息</div>
+        <dl class="dl">
+          <div><dt>地址</dt><dd>成都市成华区双桥路 171 号附 7 号商铺</dd></div>
+          <div><dt>业务</dt><dd><a href="tel:4009990004">400-999-0004</a></dd></div>
+          <div><dt>售后</dt><dd><a href="tel:13550253625">135-5025-3625</a></dd></div>
+          <div><dt>营业</dt><dd>周一至周日 09:00–20:00</dd></div>
+          <div><dt>上门</dt><dd>中心城区可预约量尺，周边区县按项目安排</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="contact">
+  <div class="wrap">
+    <div class="cta__grid">
+      <div>
+        <h2 class="reveal">先量尺，<em>再谈报价</em></h2>
+        <p class="reveal" data-d="1">带上门店正面、左右侧面和室内墙面照片，电话里先判断做法；到店能看到材料样块与成品。</p>
+        <div class="cta__btns reveal" data-d="2">
+          <a class="btn btn--light" href="tel:4009990004">拨打 400-999-0004</a>
+          <a class="btn btn--ghost" href="#craft">回看灯箱与字</a>
+        </div>
+      </div>
+      <div class="reveal" data-d="1">
+        <div class="cta__tel"><small>CALL / 业务咨询</small>400-999-0004</div>
+        <div class="cta__tel" style="margin-top:18px;font-size:clamp(18px,2vw,26px)"><small>AFTER SALES / 售后</small>135-5025-3625</div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- 页脚 -->
+<footer class="foot">
+  <div class="foot__top">
+    <div class="wrap foot__grid">
+      <div>
+        <div class="brand">
+          <span class="brand__mark">舜</span>
+          <span class="brand__txt"><strong>舜王广告·双桥</strong><span>LIGHT · SIGN · PRINT</span></span>
+        </div>
+        <p class="foot__addr"><b>成都市成华区双桥路 171 号附 7 号商铺</b>周一至周日 09:00–20:00<br>业务 400-999-0004 · 售后 135-5025-3625</p>
+      </div>
+      <div>
+        <h4>业务</h4>
+        <ul>
+          <li><a href="lightbox.html">灯箱制作</a></li>
+          <li><a href="letters.html">发光字制作</a></li>
+          <li><a href="sign.html">门头招牌</a></li>
+          <li><a href="wall.html">形象墙</a></li>
+          <li><a href="lighting.html">楼体亮化</a></li>
+          <li><a href="print.html">印刷物料</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解</h4>
+        <ul>
+          <li><a href="services.html">场景与业务</a></li>
+          <li><a href="products.html">产品实拍</a></li>
+          <li><a href="cases.html">现场案例</a></li>
+          <li><a href="process.html">服务流程</a></li>
+          <li><a href="about.html">关于我们</a></li>
+          <li><a href="contact.html">联系与到店</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>备案</h4>
+        <ul>
+          <li>蜀ICP备16023211号</li>
+          <li>增值电信业务经营许可证：川B2-20240767</li>
+          <li>作品登记：川作登字-2019-F-00037252</li>
+          <li>川公网安备 51010802000011</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="wrap foot__meta">
+    <span>© 2026 成都舜王科技有限公司综合业务部</span>
+    <span>开发与运维：成都舜王科技有限公司互联网事业部</span>
+  </div>
+</footer>
+
+<!-- 手机抽屉 -->
+<div class="drawer" id="drawer">
+  <div class="drawer__top">
+    <span class="brand__txt"><strong style="color:#EDF3EE">舜王广告·双桥</strong></span>
+    <button class="drawer__close" id="drawerClose" aria-label="关闭菜单">×</button>
+  </div>
+  <nav>
+    <a href="lightbox.html">灯箱 <span>01</span></a>
+    <a href="letters.html">发光字 <span>02</span></a>
+    <a href="sign.html">门头招牌 <span>03</span></a>
+    <a href="cases.html">现场案例 <span>04</span></a>
+    <a href="products.html">产品实拍 <span>05</span></a>
+    <a href="process.html">服务流程 <span>06</span></a>
+    <a href="services.html">业务范围 <span>07</span></a>
+    <a href="contact.html">联系与到店 <span>08</span></a>
+  </nav>
+  <div class="drawer__tel">400-999-0004</div>
+</div>
+
+<!-- 大图查看器 -->
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="查看大图">
+  <div class="viewer__box">
+    <button class="viewer__close" id="viewerClose" aria-label="关闭">×</button>
+    <img id="viewerImg" src="" alt="">
+    <div class="viewer__cap"><span id="viewerCap"></span><span>舜王广告·双桥 / 实物拍摄</span></div>
+  </div>
+</div>
+
+<script src="js/site.js"></script>
 </body>
 </html>
+
+
+
+
+
+
+
+
+
+
+
+
